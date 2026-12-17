@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kartikey | Developer Portfolio</title>
+
+    <meta name="description"
+          content="Kartikey's personal developer portfolio.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">K<span>.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="nav-btn">Let's Talk</a>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="intro">
+                <span class="dot"></span>
+                AVAILABLE FOR OPPORTUNITIES
+            </p>
+
+            <h1>
+                Hi, I'm <span>Kartikey.</span>
+                <br>
+                I build digital
+                <br>
+                experiences.
+            </h1>
+
+            <p class="hero-description">
+                I'm an aspiring Full Stack Developer
+                passionate about creating beautiful,
+                responsive and user-friendly websites.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="primary-btn">
+                    View My Work →
+                </a>
+
+                <a href="#contact" class="secondary-btn">
+                    Contact Me
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank">GitHub ↗</a>
+                <a href="https://linkedin.com/" target="_blank">LinkedIn ↗</a>
+                <a href="https://instagram.com/" target="_blank">Instagram ↗</a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <div class="image-circle">
+                <img src="data:image/png;base64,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"
+                     alt="Kartikey profile photo">
+            </div>
+
+            
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section about" id="about">
+
+        <div class="section-heading">
+            <p class="section-label">GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+
+            <div>
+                <h3>Building ideas into reality.</h3>
+            </div>
+
+            <div>
+                <p>
+                    I'm Kartikey, a BCA student and aspiring
+                    Full Stack Developer from India.
+
+                    I enjoy learning programming, designing
+                    websites and solving real-world problems
+                    through technology.
+
+                    My goal is to become a skilled developer
+                    and build meaningful digital products.
+                </p>
+
+                <a href="#contact" class="text-link">
+                    Let's work together →
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills" id="skills">
+
+        <div class="section-heading">
+            <p class="section-label">WHAT I KNOW</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skill-grid">
+
+            <div class="skill-card">
+                <h3>01</h3>
+                <h4>HTML5</h4>
+                <p>Website structure and semantic markup.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>02</h3>
+                <h4>CSS3</h4>
+                <p>Responsive layouts and modern styling.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>03</h3>
+                <h4>JavaScript</h4>
+                <p>Interactive websites and functionality.</p>
+            </div>
+
+            
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects" id="projects">
+
+        <div class="section-heading">
+            <p class="section-label">MY RECENT WORK</p>
+            <h2>Featured <span>Projects</span></h2>
+        </div>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+                <div class="project-preview preview-one">
+                    <span>01 / WEB DESIGN</span>
+                    <h3>GYM<br>WEBSITE</h3>
+                </div>
+
+                <div class="project-info">
+                    <h3>Fitness Website</h3>
+                    <p>A modern fitness website with membership plans.</p>
+                    <span>HTML • CSS</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-preview preview-two">
+                    <span>02 / WEB DESIGN</span>
+                    <h3>MY<br>PORTFOLIO</h3>
+                </div>
+
+                <div class="project-info">
+                    <h3>Personal Portfolio</h3>
+                    <p>A premium portfolio showcasing my skills.</p>
+                    <span>HTML • CSS</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-preview preview-three">
+                    <span>03 / WEB DESIGN</span>
+                    <h3>FOOD<br>HUB</h3>
+                </div>
+
+                <div class="project-info">
+                    <h3>Restaurant Website</h3>
+                    <p>A clean restaurant website with a menu layout.</p>
+                    <span>HTML • CSS</span>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact" id="contact">
+
+        <div class="section-heading">
+            <p class="section-label">GET IN TOUCH</p>
+            <h2>Let's build something <span>great.</span></h2>
+        </div>
+
+        <p>
+            Have a project in mind? I'd love to hear from you.
+        </p>
+
+        <a href="mailto:your-email@example.com"
+           class="primary-btn">
+            Send Me an Email →
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Kartikey. All Rights Reserved.</p>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+</body>
+</html>
